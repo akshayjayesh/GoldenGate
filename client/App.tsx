@@ -32,6 +32,7 @@ const AppLayout = ({ children }: { children: React.ReactNode }) => (
     <Header />
     <main className="flex-grow pt-20">{children}</main>
     <Footer />
+    <BackToTop />
   </div>
 );
 
