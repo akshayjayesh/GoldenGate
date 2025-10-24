@@ -13,7 +13,7 @@ export function Header() {
   ];
 
   return (
-    <header className="w-full bg-white border-b border-gold/20">
+    <header className="fixed top-0 left-0 w-full z-50 bg-white/90 supports-[backdrop-filter]:bg-white/80 backdrop-blur border-b border-gold/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
