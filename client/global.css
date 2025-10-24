@@ -100,6 +100,15 @@
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Ensure anchored elements are not hidden under fixed header */
+  [id] {
+    scroll-margin-top: 5.5rem; /* ~88px to account for fixed header */
+  }
+
   body {
     @apply bg-background text-foreground;
     font-family: "Raleway", "Josefin Sans", sans-serif;
