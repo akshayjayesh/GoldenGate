@@ -2,14 +2,30 @@ export default function About() {
   return (
     <div className="w-full">
       {/* Hero Section */}
-      <section className="bg-gold/5 py-20 lg:py-32">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-5xl md:text-6xl font-serif font-bold text-gray-900 mb-6">
+      <section
+        style={{
+          backgroundImage:
+            "url(https://cdn.builder.io/api/v1/image/assets%2F9e5464ed21f1499c91aab477b8b54d6e%2F6b1eb68a63a2464a95621546f52bf33d)",
+          backgroundRepeat: "no-repeat",
+          backgroundPosition: "center",
+          backgroundSize: "cover",
+          padding: "128px 0 81px",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "896px",
+            textAlign: "center",
+            margin: "0 auto",
+            padding: "0 32px 24px",
+          }}
+        >
+          <h1 className="text-[60px] leading-[60px] text-black mb-6 font-serif">
             Get to Know Us
           </h1>
-          <p className="text-xl text-gray-600">
+          <div className="text-[20px] leading-[28px] font-semibold text-[rgba(74,74,74,1)]">
             Your Preferred Interior Design Studio
-          </p>
+          </div>
         </div>
       </section>
 
